@@ -1,0 +1,13 @@
+# Node
+node_modules/
+npm-debug.log*
+.DS_Store
+
+# Firebase
+.firebase/
+firebase-debug.log*
+
+# Проект
+node_modules/
+public/
+.env
